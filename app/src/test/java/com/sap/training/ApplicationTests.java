@@ -25,6 +25,7 @@ class ApplicationTests {
 
         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
         assertThat(response.getBody()).isEqualTo("Hello from Nandini This is a devops demo");
+        
     }
 
     @Test
